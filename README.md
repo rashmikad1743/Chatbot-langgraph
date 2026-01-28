@@ -30,14 +30,17 @@ This project demonstrates how to create an **agent-based chatbot workflow** usin
 
 ## 📁 Project Structure
 
+```text
 langgraph-groq-chatbot/
 │
-├── app.py
-├── graph.py
+├── app.py                # Streamlit UI
+├── graph.py              # LangGraph logic
 ├── requirements.txt
 ├── .gitignore
 ├── .env.example
 └── README.md
 
+
 ---
+
 
